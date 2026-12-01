@@ -11,9 +11,9 @@ class Solution:
             left = max(left, height[i])
 
         for j in range(n-1, -1, -1):
-            right = max(right, height[j])
             
             right_max.append(right)
+            right = max(right, height[j])
 
         right_max.reverse()
 
