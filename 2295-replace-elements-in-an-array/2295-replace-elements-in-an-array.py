@@ -5,8 +5,6 @@ class Solution:
         for i in range(len(nums)):
             dictio[nums[i]] = i
 
-        dict_val = dictio.values()
-
         for old, new in operations:
             nums[dictio[old]] = new
             dictio[new] = dictio[old]
