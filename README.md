@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1635-number-of-good-pairs](https://github.com/Revanfer14/LeetCode/tree/master/1635-number-of-good-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Revanfer14/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Revanfer14/LeetCode/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Revanfer14/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/Revanfer14/LeetCode/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 | [3668-restore-finishing-order](https://github.com/Revanfer14/LeetCode/tree/main/3668-restore-finishing-order/) | Easy |
 ## String
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Revanfer14/LeetCode/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [3194-find-words-containing-character](https://github.com/Revanfer14/LeetCode/tree/master/3194-find-words-containing-character) |
 | [3379-score-of-a-string](https://github.com/Revanfer14/LeetCode/tree/master/3379-score-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Revanfer14/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Revanfer14/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Revanfer14/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Revanfer14/LeetCode/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 | [3536-maximum-product-of-two-digits](https://github.com/Revanfer14/LeetCode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Revanfer14/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3778-transform-array-by-parity](https://github.com/Revanfer14/LeetCode/tree/master/3778-transform-array-by-parity) |
 | [3859-maximum-product-of-two-digits](https://github.com/Revanfer14/LeetCode/tree/master/3859-maximum-product-of-two-digits) |
 ## Heap (Priority Queue)
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Revanfer14/LeetCode/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Revanfer14/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1635-number-of-good-pairs](https://github.com/Revanfer14/LeetCode/tree/master/1635-number-of-good-pairs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Revanfer14/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3778-transform-array-by-parity](https://github.com/Revanfer14/LeetCode/tree/master/3778-transform-array-by-parity) |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -295,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Revanfer14/LeetCode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Revanfer14/LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Revanfer14/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3689-maximum-total-subarray-value-i](https://github.com/Revanfer14/LeetCode/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
