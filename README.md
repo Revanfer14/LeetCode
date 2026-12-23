@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Revanfer14/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Revanfer14/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Revanfer14/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2126-destroying-asteroids](https://github.com/Revanfer14/LeetCode/tree/main/2126-destroying-asteroids/) | Medium |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Revanfer14/LeetCode/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Revanfer14/LeetCode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/Revanfer14/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/Revanfer14/LeetCode/tree/main/0506-relative-ranks/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Revanfer14/LeetCode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Revanfer14/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2126-destroying-asteroids](https://github.com/Revanfer14/LeetCode/tree/main/2126-destroying-asteroids/) | Medium |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Revanfer14/LeetCode/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 | [3536-maximum-product-of-two-digits](https://github.com/Revanfer14/LeetCode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Revanfer14/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Revanfer14/LeetCode/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Revanfer14/LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [2126-destroying-asteroids](https://github.com/Revanfer14/LeetCode/tree/main/2126-destroying-asteroids/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Revanfer14/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3689-maximum-total-subarray-value-i](https://github.com/Revanfer14/LeetCode/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 ## Enumeration
