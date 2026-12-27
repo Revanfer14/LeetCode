@@ -8,8 +8,8 @@ class Solution:
 
         res = 0
 
-        for s in stones:
-            if s in jew:
-                res += 1
+        for i, s in stone.items():
+            if i in jew:
+                res += s
 
         return res
