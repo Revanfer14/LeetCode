@@ -1,15 +1,11 @@
 class Solution:
     def numJewelsInStones(self, jewels: str, stones: str) -> int:
-        stone = Counter(stones)
-        jew = []
-
-        for a in jewels:
-            jew.append(a)
+        jew = list(jewels)
 
         res = 0
 
-        for i, s in stone.items():
-            if i in jew:
-                res += s
+        for s in stones:
+            if s in jew:
+                res += 1
 
         return res
