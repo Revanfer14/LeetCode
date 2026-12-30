@@ -7,7 +7,7 @@ class Solution:
         curr = 0
 
         while l < r:
-            curr = abs(l-r) * min(height[l], height[r])
+            curr = (r-l) * min(height[l], height[r])
             currMax = max(curr, currMax)
 
             if height[l] < height[r]:
