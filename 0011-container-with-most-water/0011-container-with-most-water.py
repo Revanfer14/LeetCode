@@ -7,8 +7,6 @@ class Solution:
         curr = 0
 
         while l < r:
-            print(l)
-            print(r)
             curr = abs(l-r) * min(height[l], height[r])
             currMax = max(curr, currMax)
 
